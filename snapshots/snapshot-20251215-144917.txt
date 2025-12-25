@@ -1,0 +1,65 @@
+================================================
+项目快照 - Project Snapshot
+生成时间: 2025-12-15 14:49:17
+================================================
+
+## 核心源码文件 (src/)
+---
+[src/components/shared/VideoWindow.tsx] - 110 行, 3642 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Battle/ChatPanel.tsx] - 96 行, 4253 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Battle/CoachBattleView.tsx] - 282 行, 18420 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Battle/LookupCounter.tsx] - 259 行, 13425 字节, 修改于: 2025-12-15 14:06:55
+[src/components/stages/Battle/StudentBattleView.tsx] - 650 行, 36471 字节, 修改于: 2025-12-15 14:02:26
+[src/components/stages/Battle/index.tsx] - 10 行, 334 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Coaching/CoachCoachingView.tsx] - 696 行, 38406 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Coaching/StudentCoachingView.tsx] - 777 行, 43257 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Coaching/config.ts] - 170 行, 6388 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Coaching/index.tsx] - 10 行, 313 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Review/CoachReviewView.tsx] - 38 行, 1283 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Review/StudentReviewView.tsx] - 206 行, 6242 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Review/index.tsx] - 10 行, 254 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Skill/CoachSkillView.tsx] - 501 行, 30961 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Skill/StudentSkillView.tsx] - 690 行, 34783 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Skill/components.tsx] - 405 行, 19549 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Skill/config.ts] - 43 行, 1494 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Skill/index.tsx] - 10 行, 267 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Surgery/CoachSurgeryView.tsx] - 371 行, 18133 字节, 修改于: 2025-12-15 14:32:40
+[src/components/stages/Surgery/StudentSurgeryView.tsx] - 155 行, 7549 字节, 修改于: 2025-12-15 14:32:40
+[src/components/stages/Surgery/index.tsx] - 8 行, 224 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Vocab/CoachVocabView.tsx] - 851 行, 50843 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Vocab/StudentVocabView.tsx] - 454 行, 24915 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Vocab/index.tsx] - 8 行, 210 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Warmup/CoachWarmupView.tsx] - 284 行, 17105 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Warmup/StudentWarmupView.tsx] - 249 行, 13474 字节, 修改于: 2025-12-15 13:15:46
+[src/components/stages/Warmup/index.tsx] - 8 行, 204 字节, 修改于: 2025-12-15 13:15:46
+[src/config/texts/battle.ts] - 79 行, 2222 字节, 修改于: 2025-12-15 13:15:46
+[src/config/texts/coaching.ts] - 130 行, 3408 字节, 修改于: 2025-12-15 13:15:46
+[src/config/texts/common.ts] - 147 行, 3857 字节, 修改于: 2025-12-15 13:23:11
+[src/config/texts/index.ts] - 24 行, 782 字节, 修改于: 2025-12-15 13:15:46
+[src/config/texts/skill.ts] - 179 行, 5587 字节, 修改于: 2025-12-15 13:15:46
+[src/config/texts/surgery.ts] - 106 行, 3235 字节, 修改于: 2025-12-15 13:15:46
+[src/config/texts/vocab.ts] - 123 行, 3514 字节, 修改于: 2025-12-15 13:15:46
+[src/config/texts/warmup.ts] - 103 行, 2916 字节, 修改于: 2025-12-15 13:15:46
+
+## 组件文件 (components/)
+---
+[components/Classroom.tsx] - 374 行, 15980 字节, 修改于: 2025-12-15 13:15:46
+[components/Landing.tsx] - 101 行, 4450 字节, 修改于: 2025-12-15 13:15:46
+[components/Loading.tsx] - 125 行, 5156 字节, 修改于: 2025-12-15 13:15:46
+
+## 配置文件
+---
+[package.json] - 29 行, 736 字节, 修改于: 2025-12-15 13:32:53
+[tsconfig.json] - 28 行, 542 字节, 修改于: 2025-12-09 06:27:08
+[vite.config.ts] - 23 行, 580 字节, 修改于: 2025-12-09 06:27:08
+[store.ts] - 748 行, 26522 字节, 修改于: 2025-12-15 13:15:46
+
+## 文档文件 (docs/)
+---
+[docs/LOOKUP_COUNTER_EFFECTS.md] - 284 行, 8535 字节, 修改于: 2025-12-15 14:02:26
+[docs/TEXT_FIELDS_MAP.md] - 362 行, 16640 字节, 修改于: 2025-12-15 13:15:46
+[docs/VERSION_CONTROL.md] - 261 行, 6012 字节, 修改于: 2025-12-15 13:32:53
+
+================================================
+快照生成完成
+================================================
